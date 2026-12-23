@@ -31,6 +31,7 @@ service_orders                 [Array] List of orders
     delivery_charge                [Number] Order delivery charge
     customer                       [Object] Customer info
         name                           [String] Customer name (max length 45)
+        location                       [String] Ship location name (max length 35)
         address1                       [String] Address line 1 (max length 35)
         address2                       [String] Address line 2 (max length 35)
         city                           [String] City (max length 20)
